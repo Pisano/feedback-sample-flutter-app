@@ -31,6 +31,19 @@ target 'Runner' do
   use_frameworks!
 
   flutter_install_all_ios_pods File.dirname(File.realpath(__FILE__))
+
+  # With Swift Package Manager the plugin's Package.swift brings Pisano 2.0.x;
+  # adding the pod as well would embed the framework twice.
+  # With CocoaPods: the Trunk is read-only since December 2, 2026 and stops at
+  # Pisano 2.0.0, so take native iOS 2.0.1 from its git tag.
+  spm_enabled = begin
+    JSON.parse(File.read(File.join(__dir__, '..', '.flutter-plugins-dependencies')))
+        .dig('swift_package_manager_enabled', 'ios') == true
+  rescue StandardError
+    false
+  end
+  pod 'Pisano', :git => 'https://github.com/Pisano/pisano-ios.git', :tag => '2.0.1' unless spm_enabled
+
   target 'RunnerTests' do
     inherit! :search_paths
   end
