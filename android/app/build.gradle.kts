@@ -50,6 +50,10 @@ flutter {
 }
 
 dependencies {
+    // Plugin 1.0.0 asks for co.pisano:feedback 2.0.0; Gradle takes the higher
+    // version, so this brings native Android 2.0.1 (links that leave the survey
+    // open in a Custom Tab). Drop it once the plugin itself requires 2.0.1.
+    implementation("co.pisano:feedback:2.0.1")
     // Optional: enables in-app review integration used by the native SDK layer.
     // Safe to include; if unused, it will be stripped by R8.
     implementation("com.google.android.play:review:2.0.1")

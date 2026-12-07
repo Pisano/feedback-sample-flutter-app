@@ -2,7 +2,11 @@
 
 Standalone Flutter sample app that uses `feedback_flutter_sdk` via a **remote git dependency** (NOT a local path).
 
-**SDK version in this sample:** `feedback_flutter_sdk` **1.0.0** (native Pisano 2.0: Android `co.pisano:feedback` **2.0.0**, iOS Pisano **2.0.0**, iOS 15+)
+**SDK version in this sample:** `feedback_flutter_sdk` **1.0.0** (native Pisano 2.0: Android `co.pisano:feedback` **2.0.1**, iOS Pisano **2.0.1**, iOS 15+)
+
+iOS gets Pisano 2.0.1 either way: with Swift Package Manager (the Flutter default) the plugin resolves the newest 2.0.x; with CocoaPods, `ios/Podfile` takes 2.0.1 from the pisano-ios git tag, because the CocoaPods Trunk is read-only since December 2, 2026 and stops at 2.0.0. The Podfile adds that pod only in CocoaPods mode: with Swift Package Manager on it would embed the framework twice.
+
+Android: plugin 1.0.0 asks for `co.pisano:feedback` 2.0.0, so `android/app/build.gradle.kts` adds `implementation("co.pisano:feedback:2.0.1")`; Gradle takes the higher version.
 
 > This repository is a **sample app repo**. The **SDK source code is not in this repo**.
 
