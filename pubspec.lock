@@ -61,11 +61,11 @@ packages:
     dependency: "direct main"
     description:
       path: "."
-      ref: "1.0.0"
-      resolved-ref: "82ddf1ced1e355b25770cbdb7a0f2f5921ba7880"
+      ref: "1.0.1"
+      resolved-ref: d9fd6a998f7ac5a104e8055236c7d6122ecd2223
       url: "https://github.com/Pisano/feedback-flutter-sdk.git"
     source: git
-    version: "1.0.0"
+    version: "1.0.1"
   flutter:
     dependency: "direct main"
     description: flutter

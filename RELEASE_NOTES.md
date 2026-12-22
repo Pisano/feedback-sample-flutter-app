@@ -1,5 +1,12 @@
 # Release Notes — feedback-sample-flutter-app
 
+## v1.0.1
+
+Sample app on **feedback_flutter_sdk 1.0.1**. No app code changes.
+
+- Android: native `co.pisano:feedback` **2.0.2**, brought by the plugin; the app no longer adds its own dependency. Links that leave the survey open in a Custom Tab; in a bottom sheet the text field stays above the keyboard.
+- iOS: native Pisano **2.0.1**: links that leave the survey open in an in-app browser. With CocoaPods, `ios/Podfile` takes it from the pisano-ios git tag (the CocoaPods Trunk is read-only and stops at 2.0.0); with Swift Package Manager the plugin resolves it.
+
 ## v1.0.0 — 2026-11-23
 
 Sample app on **feedback_flutter_sdk 1.0.0** (native Pisano 2.0).
