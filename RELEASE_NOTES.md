@@ -4,7 +4,9 @@
 
 Sample app on **feedback_flutter_sdk 1.0.2**. No app code changes.
 
-- Android: native `co.pisano:feedback` **2.0.4**. `init()` sends its request when the app is in the foreground; `healthCheck()` no longer uses up a turn of the display rate.
+- Android: native `co.pisano:feedback` **2.0.4** (was 2.0.2).
+  - From 2.0.4: `init()` sends its request when the app comes to the foreground; `healthCheck()` no longer uses up a turn of the display rate; `clear()` before `init()` no longer turns off the display rate and display once until a restart.
+  - From 2.0.3, in bottom sheet surveys: the first taps work while the keyboard is open, the sheet returns to half height after the keyboard closes, and it can be dragged while the keyboard is open. Material Components is 1.12.0; `compileSdk` must be 34 or higher.
 - iOS: native Pisano **2.0.2**. `healthCheck()` is `false` when display once blocks the survey, as on Android.
 
 ## v1.0.1
