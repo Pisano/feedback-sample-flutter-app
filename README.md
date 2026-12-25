@@ -2,11 +2,11 @@
 
 Standalone Flutter sample app that uses `feedback_flutter_sdk` via a **remote git dependency** (NOT a local path).
 
-**SDK version in this sample:** `feedback_flutter_sdk` **1.0.1** (native Pisano 2.0: Android `co.pisano:feedback` **2.0.2**, iOS Pisano **2.0.1**, iOS 15+)
+**SDK version in this sample:** `feedback_flutter_sdk` **1.0.2** (native Pisano 2.0: Android `co.pisano:feedback` **2.0.4**, iOS Pisano **2.0.2**, iOS 15+)
 
-iOS gets Pisano 2.0.1 either way: with Swift Package Manager (the Flutter default) the plugin resolves the newest 2.0.x; with CocoaPods, `ios/Podfile` takes 2.0.1 from the pisano-ios git tag, because the CocoaPods Trunk is read-only since December 2, 2026 and stops at 2.0.0. The Podfile adds that pod only in CocoaPods mode: with Swift Package Manager on it would embed the framework twice.
+iOS gets Pisano 2.0.2 either way: with Swift Package Manager (the Flutter default) the plugin resolves the newest 2.0.x; with CocoaPods, `ios/Podfile` takes 2.0.2 from the pisano-ios git tag, because the CocoaPods Trunk is read-only since December 2, 2026 and stops at 2.0.0. The Podfile adds that pod only in CocoaPods mode: with Swift Package Manager on it would embed the framework twice.
 
-Android: the plugin brings `co.pisano:feedback` 2.0.2; the app adds nothing.
+Android: the plugin brings `co.pisano:feedback` 2.0.4; the app adds nothing.
 
 > This repository is a **sample app repo**. The **SDK source code is not in this repo**.
 
@@ -54,7 +54,7 @@ dependencies:
   feedback_flutter_sdk:
     git:
       url: https://github.com/Pisano/feedback-flutter-sdk.git
-      ref: 1.0.1
+      ref: 1.0.2
 ```
 
 Then:
@@ -342,7 +342,7 @@ Xcode “Run” does not automatically apply `--dart-define-from-file`. For loca
 
 ### Is there a `healthCheck()` API?
 
-Yes, since 1.0.0: `await feedbackSdk.healthCheck()` tells whether `show()` would open a survey right now, without showing anything.
+Yes, since 1.0.0: `await feedbackSdk.healthCheck()` tells whether a survey can be shown right now, without showing anything. The display rate is not checked, so `show()` can still complete with `displayRateLimited`.
 
 ## ✅ Smoke tests
 
