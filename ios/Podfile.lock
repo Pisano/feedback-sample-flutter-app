@@ -1,14 +1,14 @@
 PODS:
-  - feedback_flutter_sdk (1.0.1):
+  - feedback_flutter_sdk (1.0.2):
     - Flutter
     - Pisano (~> 2.0.0)
   - Flutter (1.0.0)
-  - Pisano (2.0.1)
+  - Pisano (2.0.2)
 
 DEPENDENCIES:
   - feedback_flutter_sdk (from `.symlinks/plugins/feedback_flutter_sdk/ios`)
   - Flutter (from `Flutter`)
-  - Pisano (from `https://github.com/Pisano/pisano-ios.git`, tag `2.0.1`)
+  - Pisano (from `https://github.com/Pisano/pisano-ios.git`, tag `2.0.2`)
 
 EXTERNAL SOURCES:
   feedback_flutter_sdk:
@@ -17,18 +17,18 @@ EXTERNAL SOURCES:
     :path: Flutter
   Pisano:
     :git: https://github.com/Pisano/pisano-ios.git
-    :tag: 2.0.1
+    :tag: 2.0.2
 
 CHECKOUT OPTIONS:
   Pisano:
     :git: https://github.com/Pisano/pisano-ios.git
-    :tag: 2.0.1
+    :tag: 2.0.2
 
 SPEC CHECKSUMS:
-  feedback_flutter_sdk: 9a745b91c0c26154d0db1890dc54b93fe67d4aa0
+  feedback_flutter_sdk: 8c03443e34e07ac749961952cc1f6daacba1bd62
   Flutter: 71a624a5bc0c04062bf19101d501e466baf2fb47
-  Pisano: db21ec513c2dc56e9fccf3098abb81dcde690709
+  Pisano: 7dad01a96096ad1c9153c7b49d364ac4a13b4c96
 
-PODFILE CHECKSUM: 420386d130e41dd47908debf3b469d773ed4ed17
+PODFILE CHECKSUM: ddecc5b9beedc1d0a762a5cbe9a4bc9ee03f966f
 
 COCOAPODS: 1.17.0

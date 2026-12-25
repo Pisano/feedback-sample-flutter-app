@@ -1,5 +1,12 @@
 # Release Notes — feedback-sample-flutter-app
 
+## v1.0.2
+
+Sample app on **feedback_flutter_sdk 1.0.2**. No app code changes.
+
+- Android: native `co.pisano:feedback` **2.0.4**. `init()` sends its request when the app is in the foreground; `healthCheck()` no longer uses up a turn of the display rate.
+- iOS: native Pisano **2.0.2**. `healthCheck()` is `false` when display once blocks the survey, as on Android.
+
 ## v1.0.1
 
 Sample app on **feedback_flutter_sdk 1.0.1**. No app code changes.
